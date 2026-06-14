@@ -333,34 +333,8 @@ suspicious cloud API activity after metadata access
 
 ## Safety Notice
 
-Do not commit malware binaries to this repository.
+No malware binaries commited to this repository.
 
-Safe to include:
-
-```text
-hashes
-paths
-queries
-screenshots
-analysis notes
-detection logic
-defensive recommendations
-```
-
-Do not include:
-
-```text
-malware samples
-private keys
-cloud account IDs
-production IP addresses
-internal hostnames
-sensitive logs
-credentials
-live C2 access details
-```
-
----
 
 ## Summary
 
