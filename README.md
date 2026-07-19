@@ -318,6 +318,11 @@ should never be uploaded directly to GitHub.
 See the [AWS honeypot deployment and monitoring guide](docs/deployment-guide.md)
 for implementation details.
 
+## Investigation Guides
+
+- [Elastic threat-hunting queries](docs/elastic-queries.md)
+- [Safe malware-analysis workflow](docs/malware-analysis.md)
+
 ## Summary
 
 This lab demonstrates an end-to-end threat intelligence workflow using a
